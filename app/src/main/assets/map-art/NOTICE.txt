@@ -1,0 +1,6 @@
+Street artwork: Bengaluru sample area, not live location.
+Map data copyright OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Source: Overpass query way[highway](12.969,77.584,12.983,77.601); out geom; downloaded 14 December 2026.
+Source geometry is included in data/map-art/streets.geojson in the source repository. No GPS coordinates are sent to a map provider by this tile.

@@ -1,0 +1,4 @@
+<!-- Original RideOS symbol, matched to the utility icons' stroke and viewport. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="28dp" android:height="28dp" android:viewportWidth="24" android:viewportHeight="24">
+ <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M6,6L18,18M18,6L6,18"/>
+</vector>

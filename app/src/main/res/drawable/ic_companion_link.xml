@@ -1,0 +1,6 @@
+<!-- Original RideOS companion-display icon. MIT License. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="28dp" android:height="28dp" android:viewportWidth="24" android:viewportHeight="24">
+ <path android:fillColor="#34C759" android:pathData="M6,1 L18,1 Q23,1 23,6 L23,18 Q23,23 18,23 L6,23 Q1,23 1,18 L1,6 Q1,1 6,1 Z"/>
+ <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:strokeLineJoin="round" android:pathData="M5,6 L19,6 L19,16 L5,16 Z M9,19 L15,19 M12,16 L12,19"/>
+ <path android:fillColor="#FFFFFF" android:pathData="M10,8 L15,11 L10,14 Z"/>
+</vector>

@@ -1,0 +1,30 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent">
+ <LinearLayout android:id="@+id/dashboard" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp">
+  <FrameLayout android:id="@+id/headerBar" android:layout_width="match_parent" android:layout_height="48dp">
+   <TextView android:id="@+id/brand" android:layout_width="wrap_content" android:layout_height="32dp" android:gravity="center_vertical" android:text="RideOS" android:textSize="18sp" android:fontFamily="sans-serif-medium" android:letterSpacing="-0.025"/>
+   <in.rideos.dashboard.TopSpeedView android:id="@+id/topSpeed" android:layout_width="140dp" android:layout_height="48dp" android:layout_gravity="center" android:contentDescription="Open speedometer"/>
+   <LinearLayout android:id="@+id/statusStrip" android:layout_width="wrap_content" android:layout_height="32dp" android:gravity="center_vertical" android:layout_gravity="end">
+    <in.rideos.dashboard.StatusIcon android:id="@+id/status" android:layout_width="28dp" android:layout_height="match_parent"/>
+    <in.rideos.dashboard.StatusIcon android:id="@+id/network" android:layout_width="28dp" android:layout_height="match_parent"/>
+    <in.rideos.dashboard.StatusIcon android:id="@+id/bluetooth" android:layout_width="28dp" android:layout_height="match_parent"/>
+    <in.rideos.dashboard.StatusIcon android:id="@+id/power" android:layout_width="32dp" android:layout_height="match_parent"/>
+   </LinearLayout>
+  </FrameLayout>
+  <FrameLayout android:id="@+id/widgetHost" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:layout_marginBottom="4dp"/>
+  <FrameLayout android:id="@+id/bottomBar" android:layout_width="match_parent" android:layout_height="70dp">
+   <LinearLayout android:id="@+id/normalBar" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <TextView android:id="@+id/footer" android:layout_width="match_parent" android:layout_height="18dp" android:gravity="center_vertical" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+    <in.rideos.dashboard.ResponsiveTray android:id="@+id/fixedTray" android:layout_width="match_parent" android:layout_height="52dp" android:gravity="center_vertical">
+     <in.rideos.dashboard.LaunchTile android:id="@+id/trips" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:text="My rides"/>
+     <in.rideos.dashboard.LaunchTile android:id="@+id/tools" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:layout_marginStart="8dp" android:text="Quick controls"/>
+     <in.rideos.dashboard.LaunchTile android:id="@+id/touchLock" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:layout_marginStart="8dp" android:text="Touch lock"/>
+     <in.rideos.dashboard.LaunchTile android:id="@+id/resetLayout" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:layout_marginStart="8dp" android:text="Reset layout"/>
+     <in.rideos.dashboard.ThemeButton android:id="@+id/themeSwitch" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:layout_marginStart="8dp" android:contentDescription="Change appearance"/>
+     <in.rideos.dashboard.LaunchTile android:id="@+id/settings" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:layout_marginStart="8dp" android:text="Settings"/>
+     <in.rideos.dashboard.LaunchTile android:id="@+id/diplay" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:layout_marginStart="8dp" android:text="CarPlay"/>
+    </in.rideos.dashboard.ResponsiveTray>
+   </LinearLayout>
+   <in.rideos.dashboard.ResponsiveTray android:id="@+id/editorBar" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="52dp" android:layout_gravity="bottom" android:gravity="center_vertical" android:visibility="gone"/>
+  </FrameLayout>
+ </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,33 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+    <application android:label="RideOS" android:theme="@style/RideTheme" android:allowBackup="false" android:usesCleartextTraffic="false" android:icon="@drawable/ic_ride">
+        <activity android:name=".MainActivity" android:exported="true" android:screenOrientation="reverseLandscape" android:launchMode="singleTask" android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".HomeChooserActivity" android:exported="false" android:excludeFromRecents="true" android:theme="@style/HomeChooserTheme" />
+        <activity android:name=".ScreenLockSetupActivity" android:exported="false" android:excludeFromRecents="true" android:theme="@style/HomeChooserTheme" />
+        <receiver android:name=".ScreenLockAdmin" android:exported="true" android:permission="android.permission.BIND_DEVICE_ADMIN" android:label="RideOS screen lock">
+            <meta-data android:name="android.app.device_admin" android:resource="@xml/screen_lock_admin" />
+            <intent-filter><action android:name="android.app.action.DEVICE_ADMIN_ENABLED" /></intent-filter>
+        </receiver>
+        <service android:name=".RideService" android:exported="false" android:foregroundServiceType="location" />
+        <receiver android:name=".BootReceiver" android:exported="false">
+            <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED" /></intent-filter>
+        </receiver>
+    </application>
+</manifest>

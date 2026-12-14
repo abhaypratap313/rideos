@@ -1,0 +1,30 @@
+{
+  "lucide": {
+    "source": "https://github.com/lucide-icons/lucide",
+    "commit": "bc3f40176b3c9a1a1a926652a1c4de414d8d6356",
+    "license": "ISC; includes applicable Feather MIT notice",
+    "icons": [
+      "route",
+      "sliders-horizontal",
+      "lock-keyhole",
+      "rotate-ccw",
+      "settings",
+      "sun",
+      "moon",
+      "contrast",
+      "map",
+      "gauge",
+      "play",
+      "pause",
+      "cloud",
+      "search",
+      "house",
+      "focus"
+    ]
+  },
+  "companion": {
+    "owner": "RideOS contributors",
+    "license": "MIT",
+    "use": "Original display/play icon; not an official Apple icon."
+  }
+}
